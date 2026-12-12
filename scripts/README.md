@@ -84,3 +84,9 @@ node scripts/inject_plan.mjs $T index.html zak2026-offline.html
 - Les **cases grises** des roulements (F-Frei si férié) ne sont pas lisibles dans le texte du PDF.
 - Le parseur repère les colonnes par la position des en-têtes : si HCR change la mise en page du PDF, revérifier.
 - Ne pas mettre les PDF HCR ni les JSON intermédiaires dans ce dépôt public.
+
+## Publier sur le VPS
+
+`bash scripts/deploy_vps.sh` copie l'app vers `/var/www/hcr-astra6`, servie sur
+https://hcr.187-124-172-79.sslip.io/ (nginx `sites-available/hcr-astra6`, mot de passe : `/etc/nginx/hcr-astra6.htpasswd`).
+Penser à monter `CACHE_NAME` dans `sw-3.js` avant de publier une nouvelle version.
