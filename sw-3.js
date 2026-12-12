@@ -1,4 +1,4 @@
-var CACHE_NAME = 'hcr-fahrer-astra-v12';
+var CACHE_NAME = 'hcr-fahrer-astra-v13';
 var ASSETS = [
   './',
   './index.html',
